@@ -78,7 +78,8 @@ class Part:
         self.nozzle = nozzle
         self.part = part
         self.quantity = 1
-
+        self.onTop = 0
+        self.onBot = 0
 
 class NeoDenConverter:
     def make_component_list(self):
